@@ -12,7 +12,7 @@ This is my fork of [Eating Animation](https://github.com/Theoness1/EatingAnimati
 
 | Minecraft | Branch |
 |---|---|
-| 26.1 – 26.3 | `26.x` |
+| 26.1 – 26.4 | `26.x` |
 | 1.21.9 – 1.21.11 | `1.21.11` |
 | 1.21.4 – 1.21.8 | `1.21.8` |
 | 1.21.2 – 1.21.3 | `1.21.3` |
